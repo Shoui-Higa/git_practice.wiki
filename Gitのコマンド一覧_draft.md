@@ -1,31 +1,26 @@
-#現在入ってるブランチを確認
+#### 現在入ってるブランチを確認<br>
+`$ git branch -a`<br>
 
-`$ git branch -a`
+#### ブランチを切り替える<br>
+`$ git branch ブランチ名`<br>
 
-#新しいブランチを作成
+#### 新しいブランチを作成<br>
+`$ git checkout -b ブランチ名`<br>
 
-`$ git checkout -b ブランチ名`
+#### mainのprogを自分のブランチに持ってくる<br>
+`$ git pull origin 自分のブランチ名`<br>
 
-#mainのprogを自分のブランチに持ってくる
+#### 作成、変更したファイルを追跡対象になっているか確認<br>
+`$ git states`<br>
 
-`$ git pull origin 自分のブランチ名`
+#### git statesで赤色で表示されたファイルを追跡対象にする<br>
+`$ git add ディレクトリ/ファイル名`<br>
 
-#作成、変更したファイルを追跡対象になっているか確認
+#### コメントをつけてコミットする<br>
+`$ git commit -m "コメント"`<br>
 
-`$ git states`
+#### 最後に投稿する<br>
+`$ git push origin ブランチ名`<br>
 
-#git statesで赤色で表示されたファイルを追跡対象にする
-
-`$ git add ディレクトリ/ファイル名`
-
-#コメントをつけてコミットする
-
-`$ git commit -m "コメント"`
-
-#最後に投稿する
-
-`$ git push origin ブランチ名`
-
-#ブランチをグラフで確認する
-
-`$ git log --graph`
+#### ブランチをグラフで確認する<br>
+`$ git log --graph`<br>
